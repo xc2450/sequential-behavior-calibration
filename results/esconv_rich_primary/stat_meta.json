@@ -1,0 +1,13 @@
+{
+ "n_test_prefixes": 3050,
+ "n_test_convs": 260,
+ "n_cells": 35,
+ "cell_coverage": 0.9980327868852459,
+ "m5_primary": "M5_conditional_rich",
+ "human_test_dist": {
+  "disclose": 0.3944262295081967,
+  "accept": 0.32131147540983607,
+  "neutral": 0.21147540983606558,
+  "resist": 0.07278688524590164
+ }
+}

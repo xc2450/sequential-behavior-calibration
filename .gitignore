@@ -1,0 +1,37 @@
+# Allowlist: publish code, configs, aggregate results, figures and annotation labels only.
+# Corpus data, the API cache (generated text), keys, logs and manuscript files stay private.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/src/
+!/config/
+!/results/
+!/paper/
+!/annotation/
+!/docs/
+!/run_pipeline.sh
+!/run_api_pipeline.sh
+!/run_esconv_n500.sh
+
+/docs/*
+!/docs/annotation_codebook.md
+
+/paper/*
+!/paper/make_figures.py
+!/paper/make_figure1.py
+!/paper/figures/
+
+/annotation/*
+!/annotation/release/
+!/annotation/package/
+/annotation/package/*
+!/annotation/package/analyze_annotations.py
+!/annotation/package/Annotator_guide.docx
+!/annotation/package/Protocol_for_study_lead.docx
+!/annotation/package/item_manifest.json
+
+__pycache__/
+*.pyc
+.DS_Store
+.env

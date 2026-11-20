@@ -1,0 +1,16 @@
+llm,target_state,mean,size
+claude,change,1.0,147
+claude,neutral,0.9243243243243243,370
+claude,sustain,1.0,83
+gemini,change,1.0,147
+gemini,neutral,0.9162162162162162,370
+gemini,sustain,1.0,83
+gpt,change,1.0,147
+gpt,neutral,1.0,370
+gpt,sustain,1.0,83
+llama3b,change,0.8639455782312925,147
+llama3b,neutral,0.33783783783783783,370
+llama3b,sustain,0.9879518072289156,83
+qwen3b,change,0.9863945578231292,147
+qwen3b,neutral,0.8486486486486486,370
+qwen3b,sustain,0.9397590361445783,83

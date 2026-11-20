@@ -1,0 +1,15 @@
+{
+ "n_contexts": 500,
+ "n_convs": 216,
+ "n_cells": 19,
+ "cell_coverage": 0.882,
+ "m5_name": "M5_conditional_rich",
+ "human_dist": {
+  "accept": 0.382,
+  "disclose": 0.338,
+  "neutral": 0.196,
+  "resist": 0.084
+ },
+ "n_texts": 15000,
+ "empty_texts": 1
+}

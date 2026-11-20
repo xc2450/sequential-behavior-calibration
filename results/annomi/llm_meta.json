@@ -1,0 +1,15 @@
+{
+ "n_contexts": 100,
+ "n_convs": 22,
+ "n_cells": 6,
+ "cell_coverage": 0.83,
+ "m5_name": "M5_conditional_rich",
+ "human_dist": {
+  "change": 0.31,
+  "neutral": 0.59,
+  "sustain": 0.1
+ },
+ "n_texts": 5000,
+ "empty_texts": 0,
+ "labeler_acc_on_context_refs": 0.78
+}

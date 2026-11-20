@@ -1,0 +1,8 @@
+{
+ "k": 5,
+ "n_prefixes": 4802,
+ "n_convs": 133,
+ "n_cells": 17,
+ "cell_coverage": 1.0,
+ "m5_primary": "M5_conditional_rich"
+}

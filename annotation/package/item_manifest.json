@@ -1,0 +1,53 @@
+{
+ "created": "2026-11-19",
+ "seed": 20261119,
+ "set_a": {
+  "items": 300,
+  "corpus": "esconv",
+  "sampling": "simple random over all 15,067 seeker turns minus practice items",
+  "vote_distribution": {
+   "disclose": 129,
+   "accept": 84,
+   "neutral": 61,
+   "resist": 26
+  }
+ },
+ "set_b": {
+  "annomi": {
+   "contexts": 20,
+   "items": 200,
+   "by_source": {
+    "generated:gpt:M1": 20,
+    "generated:gemini:M2": 20,
+    "generated:gemini:M5": 20,
+    "generated:claude:M5": 20,
+    "generated:claude:M1": 20,
+    "generated:gpt:M2": 20,
+    "generated:claude:M2": 20,
+    "generated:gpt:M5": 20,
+    "generated:gemini:M1": 20,
+    "human::": 20
+   }
+  },
+  "esconv": {
+   "contexts": 30,
+   "items": 300,
+   "by_source": {
+    "generated:gpt:M1": 30,
+    "generated:claude:M2": 30,
+    "human::": 30,
+    "generated:gemini:M5": 30,
+    "generated:claude:M5": 30,
+    "generated:gpt:M5": 30,
+    "generated:gpt:M2": 30,
+    "generated:gemini:M1": 30,
+    "generated:claude:M1": 30,
+    "generated:gemini:M2": 30
+   }
+  }
+ },
+ "practice": {
+  "practice_a": 20,
+  "practice_b": 10
+ }
+}

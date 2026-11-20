@@ -1,0 +1,24 @@
+{
+ "C": 0.3,
+ "class_weight": "balanced",
+ "val_macro_f1": 0.538574423023594,
+ "test_macro_f1": 0.5083733064371075,
+ "test_accuracy": 0.586239396795476,
+ "test_confusion_row_norm": {
+  "change": {
+   "change": 0.4265,
+   "neutral": 0.1667,
+   "sustain": 0.2195
+  },
+  "neutral": {
+   "change": 0.3088,
+   "neutral": 0.6547,
+   "sustain": 0.2114
+  },
+  "sustain": {
+   "change": 0.2647,
+   "neutral": 0.1787,
+   "sustain": 0.5691
+  }
+ }
+}

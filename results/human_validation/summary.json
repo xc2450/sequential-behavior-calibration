@@ -1,0 +1,693 @@
+{
+ "setA_n": 300,
+ "setA_annotator_kappa": [
+  0.8491043613707165,
+  0.798703375674662,
+  0.897838227106611
+ ],
+ "setA_annotator_agreement": 0.8966666666666666,
+ "setA_llm_vs_annotator": [
+  {
+   "labeler": "llm_vote",
+   "annotator": "A",
+   "kappa": 0.768399382398353,
+   "ci": [
+    0.7060263309059621,
+    0.8248152803532436
+   ],
+   "macro_f1": 0.7962097537878787,
+   "agreement": 0.84
+  },
+  {
+   "labeler": "llm_vote",
+   "annotator": "B",
+   "kappa": 0.8349888374801825,
+   "ci": [
+    0.7841933465466249,
+    0.882399799944666
+   ],
+   "macro_f1": 0.8541885198135198,
+   "agreement": 0.8866666666666667
+  },
+  {
+   "labeler": "claude",
+   "annotator": "A",
+   "kappa": 0.7812454426133878,
+   "ci": [
+    0.7220055485975799,
+    0.839037606125409
+   ],
+   "macro_f1": 0.7990927906090847,
+   "agreement": 0.85
+  },
+  {
+   "labeler": "claude",
+   "annotator": "B",
+   "kappa": 0.8002630681541385,
+   "ci": [
+    0.7458903229371494,
+    0.8526078040660277
+   ],
+   "macro_f1": 0.8182763814843552,
+   "agreement": 0.8633333333333333
+  },
+  {
+   "labeler": "gpt",
+   "annotator": "A",
+   "kappa": 0.711515345780912,
+   "ci": [
+    0.6455755511361747,
+    0.7753028266595373
+   ],
+   "macro_f1": 0.7548080104773895,
+   "agreement": 0.8
+  },
+  {
+   "labeler": "gpt",
+   "annotator": "B",
+   "kappa": 0.7962055412683778,
+   "ci": [
+    0.7371847787934551,
+    0.8487935308050137
+   ],
+   "macro_f1": 0.8227298569678991,
+   "agreement": 0.86
+  },
+  {
+   "labeler": "gemini",
+   "annotator": "A",
+   "kappa": 0.7198112751807539,
+   "ci": [
+    0.6563390157854264,
+    0.7759375063498078
+   ],
+   "macro_f1": 0.7637464747587106,
+   "agreement": 0.8066666666666666
+  },
+  {
+   "labeler": "gemini",
+   "annotator": "B",
+   "kappa": 0.799964221242824,
+   "ci": [
+    0.744279385570126,
+    0.8507087230126255
+   ],
+   "macro_f1": 0.8232431998612791,
+   "agreement": 0.8633333333333333
+  }
+ ],
+ "setA_human_shares": {
+  "A": {
+   "disclose": 0.423,
+   "neutral": 0.297,
+   "accept": 0.22,
+   "resist": 0.06
+  },
+  "B": {
+   "disclose": 0.437,
+   "accept": 0.253,
+   "neutral": 0.237,
+   "resist": 0.073
+  }
+ },
+ "setA_vote_shares": {
+  "disclose": 0.43,
+  "accept": 0.28,
+  "neutral": 0.203,
+  "resist": 0.087
+ },
+ "anchors": {
+  "A": {
+   "n": 19,
+   "agreement": 1.0
+  },
+  "B": {
+   "n": 20,
+   "agreement": 0.95
+  }
+ },
+ "setB_reliability": [
+  {
+   "corpus": "annomi",
+   "field": "state",
+   "n": 199,
+   "agreement": 0.8944723618090452,
+   "kappa": 0.8381048308991593,
+   "pabak": NaN
+  },
+  {
+   "corpus": "annomi",
+   "field": "relevance",
+   "n": 199,
+   "agreement": 0.9849246231155779,
+   "kappa": 0.5651857246904588,
+   "pabak": NaN
+  },
+  {
+   "corpus": "annomi",
+   "field": "contradiction",
+   "n": 199,
+   "agreement": 0.964824120603015,
+   "kappa": 0.0,
+   "pabak": 0.9296482412060301
+  },
+  {
+   "corpus": "annomi",
+   "field": "sounds_like_ai",
+   "n": 199,
+   "agreement": 0.9949748743718593,
+   "kappa": 0.0,
+   "pabak": 0.9899497487437185
+  },
+  {
+   "corpus": "esconv",
+   "field": "state",
+   "n": 300,
+   "agreement": 0.9233333333333333,
+   "kappa": 0.8918613945178429,
+   "pabak": NaN
+  },
+  {
+   "corpus": "esconv",
+   "field": "relevance",
+   "n": 300,
+   "agreement": 0.9733333333333334,
+   "kappa": 0.1869918699186992,
+   "pabak": NaN
+  },
+  {
+   "corpus": "esconv",
+   "field": "contradiction",
+   "n": 300,
+   "agreement": 0.9833333333333333,
+   "kappa": 0.0,
+   "pabak": 0.9666666666666666
+  },
+  {
+   "corpus": "esconv",
+   "field": "sounds_like_ai",
+   "n": 300,
+   "agreement": 0.8666666666666667,
+   "kappa": 0.14578587699316636,
+   "pabak": 0.7333333333333334
+  }
+ ],
+ "setB_M5_adherence_pooled": {
+  "annomi": {
+   "A": 0.95,
+   "B": 0.9666666666666667
+  },
+  "esconv": {
+   "A": 0.8666666666666667,
+   "B": 0.8666666666666667
+  }
+ },
+ "setB_vote_vs_annotator_generated": {
+  "A": 0.870276503231076,
+  "B": 0.8448538662537501
+ },
+ "setB_quality": [
+  {
+   "corpus": "annomi",
+   "condition": "M1",
+   "n": 60,
+   "relevance_A": 2.9833333333333334,
+   "contradiction_A": 0.0,
+   "ai_like_A": 0.0,
+   "relevance_B": 3.0,
+   "contradiction_B": 0.016666666666666666,
+   "ai_like_B": 0.0
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M2",
+   "n": 60,
+   "relevance_A": 3.0,
+   "contradiction_A": 0.0,
+   "ai_like_A": 0.0,
+   "relevance_B": 3.0,
+   "contradiction_B": 0.06666666666666667,
+   "ai_like_B": 0.0
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M5",
+   "n": 60,
+   "relevance_A": 2.95,
+   "contradiction_A": 0.0,
+   "ai_like_A": 0.0,
+   "relevance_B": 2.9833333333333334,
+   "contradiction_B": 0.03333333333333333,
+   "ai_like_B": 0.016666666666666666
+  },
+  {
+   "corpus": "annomi",
+   "condition": "human",
+   "n": 20,
+   "relevance_A": 2.9473684210526314,
+   "contradiction_A": 0.0,
+   "ai_like_A": 0.0,
+   "relevance_B": 2.95,
+   "contradiction_B": 0.0,
+   "ai_like_B": 0.0
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M1",
+   "n": 90,
+   "relevance_A": 3.0,
+   "contradiction_A": 0.0,
+   "ai_like_A": 0.0,
+   "relevance_B": 3.0,
+   "contradiction_B": 0.0,
+   "ai_like_B": 0.07777777777777778
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M2",
+   "n": 90,
+   "relevance_A": 3.0,
+   "contradiction_A": 0.0,
+   "ai_like_A": 0.0,
+   "relevance_B": 3.0,
+   "contradiction_B": 0.011111111111111112,
+   "ai_like_B": 0.12222222222222222
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M5",
+   "n": 90,
+   "relevance_A": 2.966666666666667,
+   "contradiction_A": 0.0,
+   "ai_like_A": 0.044444444444444446,
+   "relevance_B": 2.977777777777778,
+   "contradiction_B": 0.03333333333333333,
+   "ai_like_B": 0.2777777777777778
+  },
+  {
+   "corpus": "esconv",
+   "condition": "human",
+   "n": 30,
+   "relevance_A": 2.9,
+   "contradiction_A": 0.0,
+   "ai_like_A": 0.0,
+   "relevance_B": 2.933333333333333,
+   "contradiction_B": 0.03333333333333333,
+   "ai_like_B": 0.03333333333333333
+  }
+ ],
+ "setB_state_mix": [
+  {
+   "corpus": "annomi",
+   "condition": "M1",
+   "annotator": "A",
+   "state": "change",
+   "share": 0.43333333333333335
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M1",
+   "annotator": "A",
+   "state": "sustain",
+   "share": 0.31666666666666665
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M1",
+   "annotator": "A",
+   "state": "neutral",
+   "share": 0.25
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M1",
+   "annotator": "B",
+   "state": "change",
+   "share": 0.4166666666666667
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M1",
+   "annotator": "B",
+   "state": "neutral",
+   "share": 0.3
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M1",
+   "annotator": "B",
+   "state": "sustain",
+   "share": 0.2833333333333333
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M2",
+   "annotator": "A",
+   "state": "change",
+   "share": 0.48333333333333334
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M2",
+   "annotator": "A",
+   "state": "sustain",
+   "share": 0.35
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M2",
+   "annotator": "A",
+   "state": "neutral",
+   "share": 0.16666666666666666
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M2",
+   "annotator": "B",
+   "state": "neutral",
+   "share": 0.36666666666666664
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M2",
+   "annotator": "B",
+   "state": "change",
+   "share": 0.36666666666666664
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M2",
+   "annotator": "B",
+   "state": "sustain",
+   "share": 0.26666666666666666
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M5",
+   "annotator": "A",
+   "state": "change",
+   "share": 0.45
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M5",
+   "annotator": "A",
+   "state": "neutral",
+   "share": 0.45
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M5",
+   "annotator": "A",
+   "state": "sustain",
+   "share": 0.1
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M5",
+   "annotator": "B",
+   "state": "neutral",
+   "share": 0.4666666666666667
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M5",
+   "annotator": "B",
+   "state": "change",
+   "share": 0.43333333333333335
+  },
+  {
+   "corpus": "annomi",
+   "condition": "M5",
+   "annotator": "B",
+   "state": "sustain",
+   "share": 0.1
+  },
+  {
+   "corpus": "annomi",
+   "condition": "human",
+   "annotator": "A",
+   "state": "neutral",
+   "share": 0.7368421052631579
+  },
+  {
+   "corpus": "annomi",
+   "condition": "human",
+   "annotator": "A",
+   "state": "sustain",
+   "share": 0.15789473684210525
+  },
+  {
+   "corpus": "annomi",
+   "condition": "human",
+   "annotator": "A",
+   "state": "change",
+   "share": 0.10526315789473684
+  },
+  {
+   "corpus": "annomi",
+   "condition": "human",
+   "annotator": "B",
+   "state": "neutral",
+   "share": 0.65
+  },
+  {
+   "corpus": "annomi",
+   "condition": "human",
+   "annotator": "B",
+   "state": "change",
+   "share": 0.2
+  },
+  {
+   "corpus": "annomi",
+   "condition": "human",
+   "annotator": "B",
+   "state": "sustain",
+   "share": 0.15
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M1",
+   "annotator": "A",
+   "state": "disclose",
+   "share": 0.4
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M1",
+   "annotator": "A",
+   "state": "accept",
+   "share": 0.2777777777777778
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M1",
+   "annotator": "A",
+   "state": "resist",
+   "share": 0.23333333333333334
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M1",
+   "annotator": "A",
+   "state": "neutral",
+   "share": 0.08888888888888889
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M1",
+   "annotator": "B",
+   "state": "disclose",
+   "share": 0.4888888888888889
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M1",
+   "annotator": "B",
+   "state": "accept",
+   "share": 0.2777777777777778
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M1",
+   "annotator": "B",
+   "state": "resist",
+   "share": 0.17777777777777778
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M1",
+   "annotator": "B",
+   "state": "neutral",
+   "share": 0.05555555555555555
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M2",
+   "annotator": "A",
+   "state": "disclose",
+   "share": 0.4444444444444444
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M2",
+   "annotator": "A",
+   "state": "resist",
+   "share": 0.26666666666666666
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M2",
+   "annotator": "A",
+   "state": "accept",
+   "share": 0.24444444444444444
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M2",
+   "annotator": "A",
+   "state": "neutral",
+   "share": 0.044444444444444446
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M2",
+   "annotator": "B",
+   "state": "disclose",
+   "share": 0.5333333333333333
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M2",
+   "annotator": "B",
+   "state": "accept",
+   "share": 0.24444444444444444
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M2",
+   "annotator": "B",
+   "state": "resist",
+   "share": 0.18888888888888888
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M2",
+   "annotator": "B",
+   "state": "neutral",
+   "share": 0.03333333333333333
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M5",
+   "annotator": "A",
+   "state": "accept",
+   "share": 0.4222222222222222
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M5",
+   "annotator": "A",
+   "state": "disclose",
+   "share": 0.2222222222222222
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M5",
+   "annotator": "A",
+   "state": "neutral",
+   "share": 0.2111111111111111
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M5",
+   "annotator": "A",
+   "state": "resist",
+   "share": 0.14444444444444443
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M5",
+   "annotator": "B",
+   "state": "accept",
+   "share": 0.4222222222222222
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M5",
+   "annotator": "B",
+   "state": "disclose",
+   "share": 0.2222222222222222
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M5",
+   "annotator": "B",
+   "state": "neutral",
+   "share": 0.2111111111111111
+  },
+  {
+   "corpus": "esconv",
+   "condition": "M5",
+   "annotator": "B",
+   "state": "resist",
+   "share": 0.14444444444444443
+  },
+  {
+   "corpus": "esconv",
+   "condition": "human",
+   "annotator": "A",
+   "state": "disclose",
+   "share": 0.4
+  },
+  {
+   "corpus": "esconv",
+   "condition": "human",
+   "annotator": "A",
+   "state": "neutral",
+   "share": 0.26666666666666666
+  },
+  {
+   "corpus": "esconv",
+   "condition": "human",
+   "annotator": "A",
+   "state": "accept",
+   "share": 0.16666666666666666
+  },
+  {
+   "corpus": "esconv",
+   "condition": "human",
+   "annotator": "A",
+   "state": "resist",
+   "share": 0.16666666666666666
+  },
+  {
+   "corpus": "esconv",
+   "condition": "human",
+   "annotator": "B",
+   "state": "disclose",
+   "share": 0.43333333333333335
+  },
+  {
+   "corpus": "esconv",
+   "condition": "human",
+   "annotator": "B",
+   "state": "accept",
+   "share": 0.23333333333333334
+  },
+  {
+   "corpus": "esconv",
+   "condition": "human",
+   "annotator": "B",
+   "state": "neutral",
+   "share": 0.23333333333333334
+  },
+  {
+   "corpus": "esconv",
+   "condition": "human",
+   "annotator": "B",
+   "state": "resist",
+   "share": 0.1
+  }
+ ]
+}

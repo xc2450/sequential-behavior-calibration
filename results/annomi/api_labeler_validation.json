@@ -1,0 +1,86 @@
+{
+ "val": {
+  "claude": {
+   "kappa": 0.5721599703660585,
+   "macro_f1": 0.7200869297882942,
+   "missing": 0
+  },
+  "gpt": {
+   "kappa": 0.554883771835274,
+   "macro_f1": 0.7076476545922116,
+   "missing": 0
+  },
+  "gemini": {
+   "kappa": 0.5423788406355976,
+   "macro_f1": 0.7029670840294894,
+   "missing": 0
+  },
+  "ensemble": {
+   "kappa": 0.5662812183346249,
+   "macro_f1": 0.7171057994705521
+  },
+  "confusion_ensemble": {
+   "change": {
+    "change": 156,
+    "neutral": 119,
+    "sustain": 2
+   },
+   "neutral": {
+    "change": 18,
+    "neutral": 587,
+    "sustain": 11
+   },
+   "sustain": {
+    "change": 5,
+    "neutral": 88,
+    "sustain": 92
+   }
+  },
+  "qwen7b_local": {
+   "kappa": 0.399593159457843,
+   "macro_f1": 0.5919710511814986
+  }
+ },
+ "test": {
+  "claude": {
+   "kappa": 0.520078974191271,
+   "macro_f1": 0.683889718334123,
+   "missing": 0
+  },
+  "gpt": {
+   "kappa": 0.4950356107698476,
+   "macro_f1": 0.6663330272949207,
+   "missing": 0
+  },
+  "gemini": {
+   "kappa": 0.4842637558273244,
+   "macro_f1": 0.6593348702258158,
+   "missing": 0
+  },
+  "ensemble": {
+   "kappa": 0.5265251479176125,
+   "macro_f1": 0.686465554559752
+  },
+  "confusion_ensemble": {
+   "change": {
+    "change": 190,
+    "neutral": 92,
+    "sustain": 6
+   },
+   "neutral": {
+    "change": 61,
+    "neutral": 480,
+    "sustain": 16
+   },
+   "sustain": {
+    "change": 21,
+    "neutral": 94,
+    "sustain": 101
+   }
+  },
+  "qwen7b_local": {
+   "kappa": 0.28377886203367053,
+   "macro_f1": 0.5064547826598075
+  }
+ }
+}
