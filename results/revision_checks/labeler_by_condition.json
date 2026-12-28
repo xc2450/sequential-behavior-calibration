@@ -1,0 +1,279 @@
+{
+ "by_variant": {
+  "annomi|M1": {
+   "n": 60,
+   "agree_A": 0.8666666666666667,
+   "kappa_A": 0.7913043478260869,
+   "agree_B": 0.8166666666666667,
+   "kappa_B": 0.7187899446101407,
+   "agree_A_B": 0.9166666666666666
+  },
+  "annomi|M2": {
+   "n": 60,
+   "agree_A": 0.9333333333333333,
+   "kappa_A": 0.891500904159132,
+   "agree_B": 0.7666666666666667,
+   "kappa_B": 0.654320987654321,
+   "agree_A_B": 0.7666666666666667
+  },
+  "annomi|M5": {
+   "n": 60,
+   "agree_A": 1.0,
+   "kappa_A": 1.0,
+   "agree_B": 0.9833333333333333,
+   "kappa_B": 0.9715099715099715,
+   "agree_A_B": 0.9833333333333333
+  },
+  "annomi|human": {
+   "n": 19,
+   "agree_A": 0.7894736842105263,
+   "kappa_A": 0.5681818181818181,
+   "agree_B": 0.8421052631578947,
+   "kappa_B": 0.6902173913043479,
+   "agree_A_B": 0.9473684210526315
+  },
+  "esconv|M1": {
+   "n": 90,
+   "agree_A": 0.8444444444444444,
+   "kappa_A": 0.7692730269181469,
+   "agree_B": 0.8666666666666667,
+   "kappa_B": 0.7911832946635731,
+   "agree_A_B": 0.8777777777777778
+  },
+  "esconv|M2": {
+   "n": 90,
+   "agree_A": 0.8111111111111111,
+   "kappa_A": 0.7019867549668874,
+   "agree_B": 0.8444444444444444,
+   "kappa_B": 0.737936772046589,
+   "agree_A_B": 0.9
+  },
+  "esconv|M5": {
+   "n": 90,
+   "agree_A": 0.9444444444444444,
+   "kappa_A": 0.9209555594589847,
+   "agree_B": 0.9444444444444444,
+   "kappa_B": 0.9209555594589847,
+   "agree_A_B": 1.0
+  },
+  "esconv|human": {
+   "n": 30,
+   "agree_A": 0.8333333333333334,
+   "kappa_A": 0.7634069400630915,
+   "agree_B": 0.8666666666666667,
+   "kappa_B": 0.8045602605863192,
+   "agree_A_B": 0.9
+  }
+ },
+ "by_generator": {
+  "annomi|claude": {
+   "n": 60,
+   "agree_A": 0.95,
+   "kappa_A": 0.9227467811158798,
+   "agree_B": 0.9,
+   "kappa_B": 0.8466126970600767,
+   "agree_A_B": 0.9166666666666666
+  },
+  "annomi|gemini": {
+   "n": 60,
+   "agree_A": 0.9666666666666667,
+   "kappa_A": 0.947871416159861,
+   "agree_B": 0.9166666666666666,
+   "kappa_B": 0.8718496369073045,
+   "agree_A_B": 0.9166666666666666
+  },
+  "annomi|gpt": {
+   "n": 60,
+   "agree_A": 0.8833333333333333,
+   "kappa_A": 0.8209718670076727,
+   "agree_B": 0.75,
+   "kappa_B": 0.6305418719211823,
+   "agree_A_B": 0.8333333333333334
+  },
+  "esconv|claude": {
+   "n": 90,
+   "agree_A": 0.8777777777777778,
+   "kappa_A": 0.8245303084012762,
+   "agree_B": 0.8666666666666667,
+   "kappa_B": 0.8025594149908593,
+   "agree_A_B": 0.9111111111111111
+  },
+  "esconv|gemini": {
+   "n": 90,
+   "agree_A": 0.8666666666666667,
+   "kappa_A": 0.8128573904002773,
+   "agree_B": 0.8777777777777778,
+   "kappa_B": 0.8237493323838347,
+   "agree_A_B": 0.9222222222222223
+  },
+  "esconv|gpt": {
+   "n": 90,
+   "agree_A": 0.8555555555555555,
+   "kappa_A": 0.7902097902097902,
+   "agree_B": 0.9111111111111111,
+   "kappa_B": 0.8679867986798679,
+   "agree_A_B": 0.9444444444444444
+  }
+ },
+ "by_state": {
+  "annomi|change": {
+   "recall_A": 0.975609756097561,
+   "precision_A": 0.975609756097561,
+   "n_human_A": 82,
+   "recall_B": 1.0,
+   "precision_B": 0.8902439024390244,
+   "n_human_B": 73
+  },
+  "annomi|neutral": {
+   "recall_A": 0.8269230769230769,
+   "precision_A": 0.9772727272727273,
+   "n_human_A": 52,
+   "recall_B": 0.6323529411764706,
+   "precision_B": 0.9772727272727273,
+   "n_human_B": 68
+  },
+  "annomi|sustain": {
+   "recall_A": 0.9782608695652174,
+   "precision_A": 0.8333333333333334,
+   "n_human_A": 46,
+   "recall_B": 0.9743589743589743,
+   "precision_B": 0.7037037037037037,
+   "n_human_B": 39
+  },
+  "esconv|accept": {
+   "recall_A": 0.8705882352941177,
+   "precision_A": 0.925,
+   "n_human_A": 85,
+   "recall_B": 0.8823529411764706,
+   "precision_B": 0.9375,
+   "n_human_B": 85
+  },
+  "esconv|disclose": {
+   "recall_A": 1.0,
+   "precision_A": 0.7741935483870968,
+   "n_human_A": 96,
+   "recall_B": 0.9553571428571429,
+   "precision_B": 0.8629032258064516,
+   "n_human_B": 112
+  },
+  "esconv|neutral": {
+   "recall_A": 0.7419354838709677,
+   "precision_A": 0.9583333333333334,
+   "n_human_A": 31,
+   "recall_B": 0.8148148148148148,
+   "precision_B": 0.9166666666666666,
+   "n_human_B": 27
+  },
+  "esconv|resist": {
+   "recall_A": 0.7068965517241379,
+   "precision_A": 0.9761904761904762,
+   "n_human_A": 58,
+   "recall_B": 0.7608695652173914,
+   "precision_B": 0.8333333333333334,
+   "n_human_B": 46
+  }
+ },
+ "direction": {
+  "annomi|M1_M2|A": {
+   "n": 120,
+   "n_disagree": 12,
+   "annotator_to_vote": {
+    "change->sustain": 2,
+    "neutral->change": 2,
+    "neutral->sustain": 7,
+    "sustain->neutral": 1
+   }
+  },
+  "annomi|M1_M2|B": {
+   "n": 120,
+   "n_disagree": 25,
+   "annotator_to_vote": {
+    "neutral->change": 8,
+    "neutral->sustain": 16,
+    "sustain->neutral": 1
+   }
+  },
+  "annomi|M5|A": {
+   "n": 60,
+   "n_disagree": 0,
+   "annotator_to_vote": {}
+  },
+  "annomi|M5|B": {
+   "n": 60,
+   "n_disagree": 1,
+   "annotator_to_vote": {
+    "neutral->change": 1
+   }
+  },
+  "esconv|M1_M2|A": {
+   "n": 180,
+   "n_disagree": 31,
+   "annotator_to_vote": {
+    "accept->disclose": 10,
+    "neutral->accept": 4,
+    "neutral->disclose": 1,
+    "neutral->resist": 1,
+    "resist->disclose": 15
+   }
+  },
+  "esconv|M1_M2|B": {
+   "n": 180,
+   "n_disagree": 26,
+   "annotator_to_vote": {
+    "accept->disclose": 7,
+    "accept->resist": 2,
+    "disclose->resist": 5,
+    "neutral->accept": 3,
+    "resist->disclose": 8,
+    "resist->neutral": 1
+   }
+  },
+  "esconv|M5|A": {
+   "n": 90,
+   "n_disagree": 5,
+   "annotator_to_vote": {
+    "accept->neutral": 1,
+    "neutral->accept": 2,
+    "resist->disclose": 2
+   }
+  },
+  "esconv|M5|B": {
+   "n": 90,
+   "n_disagree": 5,
+   "annotator_to_vote": {
+    "accept->neutral": 1,
+    "neutral->accept": 2,
+    "resist->disclose": 2
+   }
+  }
+ },
+ "annomi_expert_vs_vote_all_turns": {
+  "change": {
+   "change": 905,
+   "neutral": 211,
+   "sustain": 56
+  },
+  "neutral": {
+   "change": 432,
+   "neutral": 2248,
+   "sustain": 411
+  },
+  "sustain": {
+   "change": 18,
+   "neutral": 58,
+   "sustain": 463
+  }
+ },
+ "annomi_vote_shares_vs_expert": {
+  "expert": {
+   "neutral": 0.6437,
+   "change": 0.2441,
+   "sustain": 0.1122
+  },
+  "vote": {
+   "neutral": 0.5242,
+   "change": 0.2822,
+   "sustain": 0.1937
+  }
+ }
+}

@@ -18,6 +18,7 @@ The method separates a simulated user's next turn into two decisions. A small st
 | `src/llm.py`, `src/label_human.py`, `src/text_classifier.py` | Local open-weight models (MLX) and earlier labeling baselines |
 | `src/build_annotation_package.py`, `src/build_annotation_docs.py`, `src/human_validation.py` | Human-validation item sets, annotator documents and analysis |
 | `src/order_effects.py`, `src/markov_gap.py` | Robustness checks added in revision: order effects in generation, labeling and judging; how large a difference between the Markov and conditional models the design could detect |
+| `src/revision_checks.py` | Further checks added in revision (results in `results/revision_checks/`): which inputs of the conditional state model matter, agreement of the labeler with the human annotators by variant, generator and state, divergence without the labeler from the generator's own family, paired coherence and persona differences, and ESConv without the pilot contexts |
 | `config/models.json` | Model identifiers for the API generators and labelers |
 | `results/` | Aggregate results (CSV/JSON/XLSX) behind every number in the manuscript |
 | `results/run_logs/api_calls.csv` | Log of every API call: SHA-256 fingerprint of the request, model, completion status and token counts (no request or reply text) |
